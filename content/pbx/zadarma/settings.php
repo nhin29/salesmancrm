@@ -109,6 +109,20 @@ if ($action == '') {
 		</div>
 
 		<div class="pagerefresh refresh--icon admn green" onclick="openlink(\'https://salesman.pro/docs/142\')" title="Документация"><i class="icon-help"></i></div>
+		
+		<script>
+		
+		if(clipboard) clipboard.destroy();
+		
+		clipboard = new Clipboard(\'.code\');
+		clipboard.on(\'success\', function(e) {
+
+			alert("Скопировано в буфер");
+			e.clearSelection();
+
+		});
+		
+		</script>
 	';
 
 	exit();
