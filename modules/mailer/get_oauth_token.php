@@ -36,7 +36,7 @@ $redirectUri = 'https://next.isaler.ru/modules/mailer/get_oauth_token.php';
 //These details obtained are by setting up app in Google developer console.
 $clientId     = '3137464671-l8t6hca7nqi7r8jjguo0lqr0o8ci91at.apps.googleusercontent.com';
 $clientSecret = '0AXBEH-hrBBllBk0DDiBoDfi';
-$Token = 'TOKEN_REMOVED';
+$Token = ''; // Set your OAuth token here or load from environment
 
 class Google extends AbstractProvider {
 
